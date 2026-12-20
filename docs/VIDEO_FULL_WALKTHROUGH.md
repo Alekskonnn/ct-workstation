@@ -4,7 +4,7 @@
 **Audience:** Blender users, medical-imaging researchers, 3D artists, and potential contributors.  
 **Current status:** Work in progress toward 1.0. The current source identifies itself as 0.16.2. Confirm the version again before recording.
 
-**Demonstration scan:** The user identified the first scan as **CTA abdomen (Panoramix)** from 3D Slicer. The plan is to show it while teaching doctors to use the add-on, without distributing the scan or models. Its source and research/teaching restrictions are documented in [SAMPLE_CTA_ATTRIBUTION.md](SAMPLE_CTA_ATTRIBUTION.md). Ask the rights holder whether the intended public White Enterprise tutorial and displayed images are permitted. The KiTS ZIP used by the launcher is a separate scan.
+**Demonstration scan:** The user identified the first scan as **CTA abdomen (Panoramix)** from 3D Slicer. The plan is to show it while teaching doctors to use the add-on, without distributing the scan or models. Its source and research/teaching restrictions are documented in [SAMPLE_CTA_ATTRIBUTION.md](SAMPLE_CTA_ATTRIBUTION.md). Ask the rights holder whether the intended public White Enterprise tutorial and displayed images are permitted.
 
 This script works with your own voice, a neutral synthetic voice, or captions only. Keep the sentences short if using captions. Record the narration separately from the screen so you can redo any line without repeating the demo. If you use a synthetic voice, select one you have permission to use and disclose it if the platform or provider requires it.
 

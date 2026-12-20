@@ -7,7 +7,7 @@ For the preferred 5–7 minute main video, use [VIDEO_FULL_WALKTHROUGH.md](VIDEO
 **Goal:** Show what the project does, demonstrate the workflow, explain its present limitations, and invite contributors.  
 **Replace before publishing:** `[GitHub repository URL]`, the displayed version, and any release/download instructions once those exist.
 
-**Demo scan:** The original 3D Slicer sample is **CTA abdomen (Panoramix)**. The user plans to show it for teaching without distributing scan or model files. Ask the rights holder whether the planned public White Enterprise tutorial and displayed images are permitted. Its source and restrictions, and attribution for the separate KiTS ZIP used by the launcher, are in [SAMPLE_CTA_ATTRIBUTION.md](SAMPLE_CTA_ATTRIBUTION.md).
+**Demo scan:** The original 3D Slicer sample is **CTA abdomen (Panoramix)**. The user plans to show it for teaching without distributing scan or model files. Ask the rights holder whether the planned public White Enterprise tutorial and displayed images are permitted. Its source and restrictions are in [SAMPLE_CTA_ATTRIBUTION.md](SAMPLE_CTA_ATTRIBUTION.md).
 
 ## Before recording
 

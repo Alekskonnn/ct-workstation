@@ -42,10 +42,6 @@ Install TotalSegmentator separately following its own documentation and license 
 4. Enable **CT Workstation** in the add-on list.
 5. In a 3D View, press `N` and open the **CT Workstation** tab.
 
-### One-click Windows launch for the KiTS CT folder
-
-Double-click [`launch_ct_workstation.bat`](launch_ct_workstation.bat) from this project folder. It starts a fresh Blender 5.2 window, installs the current `ct_workstation` source into Blender's user add-ons folder, imports `%USERPROFILE%\Downloads\ct-abdomen-c4kc-kits-series\`, opens the four-pane viewer, saves a local recovery scene under `%LOCALAPPDATA%\CTWorkstation\Sessions\`, and starts **Segment Aorta and Branches**. It uses the TotalSegmentator executable at `%APPDATA%\Python\Python313\Scripts\TotalSegmentator.exe`. Edit the paths at the top of `launch_ct_workstation.py` or `launch_ct_workstation.bat` if you move Blender, the scan folder, or the executable. The launcher leaves any already-open Blender window untouched.
-
 ## Segment an aorta
 
 1. Click **Import DICOM Series** and choose the folder containing the CT DICOM files. The add-on selects the series with the most instances in that folder.

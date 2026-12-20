@@ -3,6 +3,9 @@
 An open-source Blender 5.2 add-on (version 0.16.3) for importing CT DICOM series, reviewing four-plane slices, segmenting vessels, and generating 3D meshes.
 
 CT Workstation is a project from **White Enterprise**.
+## Video tutorial
+
+[Watch the CT Workstation tutorial on YouTube](https://youtu.be/NIaZbFB1ozk)
 
 Copyright (c) 2026 Abel. Licensed under the MIT License; see [LICENSE](LICENSE). You may use, modify, and redistribute the project under that license, while preserving its copyright and license notices. Please credit CT Workstation as the original project and describe your changes; do not present the original project as your invention.
 

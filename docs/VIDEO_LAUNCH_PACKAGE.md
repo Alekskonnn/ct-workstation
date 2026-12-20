@@ -31,7 +31,7 @@ The times are editing targets. Speak naturally; extend a section if the interfac
 
 **Voiceover:**
 
-> Hi, I'm Abel. What if you could explore a CT scan and turn a vessel segmentation into a 3D model inside Blender? Today I'll show you CT Workstation and how it works.
+> Hi, I'm Aleksandr Belyaev. What if you could explore a CT scan and turn a vessel segmentation into a 3D model inside Blender? Today I'll show you CT Workstation and how it works.
 
 ### 0:15–0:32 — What it is and who it is for
 
@@ -161,6 +161,6 @@ Adjust chapter times to the final edit.
 
 **Voiceover:**
 
-> Hi, I'm Abel. Let me show you CT Workstation, an open-source Blender add-on for exploring CT scans and creating 3D vessel models. Import a DICOM series, navigate the slice views, run AI-assisted segmentation, and generate a mesh. It's a work in progress: small branches can be missed, so the output needs careful review. The project is for research, visualization, education, and model preparation, not diagnosis. Check out the repository and share what you're building.
+> Hi, I'm Aleksandr Belyaev. Let me show you CT Workstation, an open-source Blender add-on for exploring CT scans and creating 3D vessel models. Import a DICOM series, navigate the slice views, run AI-assisted segmentation, and generate a mesh. It's a work in progress: small branches can be missed, so the output needs careful review. The project is for research, visualization, education, and model preparation, not diagnosis. Check out the repository and share what you're building.
 
 **On screen:** `Work in progress toward 1.0` / `Research and visualization use only` / `[GitHub repository URL]`

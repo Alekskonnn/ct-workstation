@@ -1,6 +1,6 @@
 bl_info = {
     "name": "CT Workstation",
-    "author": "Abel",
+    "author": "Aleksandr Belyaev",
     "version": (0, 16, 3),
     "blender": (5, 2, 0),
     "location": "View3D > Sidebar > CT Workstation",

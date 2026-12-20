@@ -26,7 +26,7 @@ This script works with your own voice, a neutral synthetic voice, or captions on
 
 **Narration or captions:**
 
-> Hi, I'm Abel, and today I'll show you CT Workstation: an open-source Blender add-on for exploring CT scans and creating 3D vessel models. I'll walk you through how it works, what it could be useful for, and how you can help improve it.
+> Hi, I'm Aleksandr Belyaev, and today I'll show you CT Workstation: an open-source Blender add-on for exploring CT scans and creating 3D vessel models. I'll walk you through how it works, what it could be useful for, and how you can help improve it.
 
 ## 00:30–01:05 — What it can be used for
 

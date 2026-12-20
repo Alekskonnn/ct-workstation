@@ -21,7 +21,7 @@ For the current 2–3 minute launch script, recording plan, and LinkedIn/GitHub 
 
 **Show:** Title card, then Blender with the CT Workstation sidebar open.
 
-**Say:** “Hi, I'm Abel, and this is CT Workstation, an open-source Blender add-on for importing CT studies, inspecting slices, and building vessel segmentations and 3D models. The project is under active development. It is intended for research, visualization, education, and model preparation, not diagnosis.”
+**Say:** “Hi, I'm Aleksandr Belyaev, and this is CT Workstation, an open-source Blender add-on for importing CT studies, inspecting slices, and building vessel segmentations and 3D models. The project is under active development. It is intended for research, visualization, education, and model preparation, not diagnosis.”
 
 ### 0:25–1:05 — Install
 

@@ -7,7 +7,7 @@ CT Workstation is a project from **White Enterprise**.
 
 [![Watch the CT Workstation tutorial](https://img.youtube.com/vi/NIaZbFB1ozk/maxresdefault.jpg)](https://youtu.be/NIaZbFB1ozk)
 
-Copyright (c) 2026 Abel. Licensed under the MIT License; see [LICENSE](LICENSE). You may use, modify, and redistribute the project under that license, while preserving its copyright and license notices. Please credit CT Workstation as the original project and describe your changes; do not present the original project as your invention.
+Copyright (c) 2026 Aleksandr Belyaev. Licensed under the MIT License; see [LICENSE](LICENSE). You may use, modify, and redistribute the project under that license, while preserving its copyright and license notices. Please credit CT Workstation as the original project and describe your changes; do not present the original project as your invention.
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidance and safe data-sharing rules. A recording-ready walkthrough is in [docs/VIDEO_FULL_WALKTHROUGH.md](docs/VIDEO_FULL_WALKTHROUGH.md), with launch and post drafts in [docs/VIDEO_LAUNCH_PACKAGE.md](docs/VIDEO_LAUNCH_PACKAGE.md).
 

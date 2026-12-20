@@ -1,0 +1,32 @@
+# Local studies, generated artifacts, and Blender review scenes
+.ctwritable/
+*.blend
+ct_workstation_addon.zip
+ct_workstation_pydeps/
+testdata/mesh_check/
+
+# Private development records; do not publish ADRs with the public repository
+docs/adr/
+AGENTS.md
+*.lnk
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Medical image data: only the explicitly synthetic DICOM fixture is tracked
+*.dcm
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+!testdata/synthetic_ct/*.dcm
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
